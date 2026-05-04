@@ -3,3 +3,7 @@ ch07/human_activity/human_activity/train/X_train.txt
 ch07/santander-customer-satisfaction/sample_submission.csv
 ch07/santander-customer-satisfaction/test.csv
 ch07/santander-customer-satisfaction/train.csv
+
+ch08/boston_house_prices.csv
+ch08/house_price.csv
+ch08/train.csv
